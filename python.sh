@@ -1,5 +1,0 @@
-VERSION='1.0.0'
-
-DOCKER_USER='codermattie'
-DOCKER_VERSION='1'
-
